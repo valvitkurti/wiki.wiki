@@ -7,4 +7,4 @@
 * Another Link
 
 # CV 
-* [Curriculum Vitae Tips](/valvitkurti/wiki/wiki/Curriculum-Vitae.md)
+* [Curriculum Vitae Tips](../Curriculum-Vitae)
