@@ -1,1 +1,0 @@
-This page shoould have a footer inherited from _Footer.md file
