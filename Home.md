@@ -7,4 +7,4 @@
 * Another Link
 
 # CV 
-* [Curriculum Vitae Tips](../Curriculum-Vitae)
+* [Curriculum Vitae Tips](Curriculum-Vitae)
