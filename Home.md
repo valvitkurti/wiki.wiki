@@ -7,7 +7,7 @@
 * Another Link
 
 # Books
-* [Interesting Books to Read](Curriculum-Vitae)
+* Interesting [Books](Books) to Read
 
 # CV 
-* [Curriculum Vitae Tips](Books)
+* [Curriculum Vitae](Curriculum-Vitae) Tips
