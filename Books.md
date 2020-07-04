@@ -45,6 +45,11 @@ This book addresses the topic of software design: how to decompose complex softw
 
 You can't prepare an answer for every interview question. So, of the thousands of questions they might ask, which ones will they ask?
 
+## &#8226; [Q Tips](https://www.amazon.co.uk/gp/product/B00UZ8OMME)<br>
+Fast, Scalable and Maintainable Kdb+<br>
+
+Learn q by building a real life application. Q Tips teaches you everything you need to know to build a fully functional CEP engine. Advanced topics include profiling an active q server, derivatives pricing and histogram charting. 
+
 ## &#8226; [Other Book](https://www.amazon.co.uk/gp/product/B00L3SYV3A)<br>
 Book description (Optional)<br>
 
