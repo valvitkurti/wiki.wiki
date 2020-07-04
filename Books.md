@@ -50,6 +50,11 @@ Fast, Scalable and Maintainable Kdb+<br>
 
 Learn q by building a real life application. Q Tips teaches you everything you need to know to build a fully functional CEP engine. Advanced topics include profiling an active q server, derivatives pricing and histogram charting. 
 
+## &#8226; [Daring Greatly](https://www.amazon.co.uk/gp/product/0670923540)<br>
+How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead<br>
+
+Dr. Brené Brown offers a powerful new vision in Daring Greatly that encourages us to embrace vulnerability and imperfection, to live wholeheartedly and courageously.
+
 ## &#8226; [Other Book](https://www.amazon.co.uk/gp/product/B00L3SYV3A)<br>
 Book description (Optional)<br>
 
