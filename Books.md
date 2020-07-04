@@ -9,5 +9,15 @@ I'd highly recommend to submit your reviews for any of the books you read. It wi
 
 
 # Books:
-* Book 1
+* [Are Your Lights On?](https://www.amazon.co.uk/gp/product/0932633161)
+How to Figure Out What the Problem Really is<br>
+
+Just follow this four-step process:
+1. identify the true problem
+2. determine the problem's owner
+3. locate the problem's source
+4. decide whether or not to solve it
+
 * Book 2
+* Book 3
+* Book 4
