@@ -31,13 +31,21 @@ WHAT'S INSIDE?
 - Techniques to prepare for and ace the “soft” side of the interview: behavioral questions.
 - For interviewers and companies: details on what makes a good interview question and hiring process.
 
-## &#8226; [Other Book](https://www.amazon.co.uk/gp/product/0984782850)<br>
-Book description (Optional)<br>
+## &#8226; [A Philosophy of Software Design](https://www.amazon.co.uk/gp/product/B07N1XLQ7D)<br>
+A Philosophy of Software Design<br>
 
-- highlight 1
-- highlight 2
+This book addresses the topic of software design: how to decompose complex software systems into modules (such as classes and methods) that can be implemented relatively independently.
+<br>The book first introduces the fundamental problem in software design, which is managing complexity.
+<br>It then discusses philosophical issues about how to approach the software design process, and it presents a collection of design principles to apply during software design.
+<br>The book also introduces a set of red flags that identify design problems.
+<br>You can apply the ideas in this book to minimize the complexity of large software systems, so that you can write software more quickly and cheaply.
 
-## &#8226; [Yet anOther Book](https://www.amazon.co.uk/gp/product/0984782850)<br>
+## &#8226; [Why You?](https://www.amazon.co.uk/gp/product/0984782850)<br>
+101 Interview Questions You'll Never Fear Again<br>
+
+You can't prepare an answer for every interview question. So, of the thousands of questions they might ask, which ones will they ask?
+
+## &#8226; [Other Book](https://www.amazon.co.uk/gp/product/B00L3SYV3A)<br>
 Book description (Optional)<br>
 
 - highlight 1
